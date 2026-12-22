@@ -28,7 +28,7 @@ Methodologically, I use quantitative, computational, and mixed-methods approache
 
 My dissertation examines how the peer specialist role is defined and valued in the labor market. In *Rhetoric of Peer Support and Reality of Labor*, I analyze peer specialist job postings to study how employers construct the role, the institutional contexts that shape it, and how the work is compensated.
 
-In August 2027, I will join the School of Social Work at Arizona State University as a tenure-track Assistant Professor.
+In August 2027, I will join the School of Social Work at Arizona State University as a tenure-track Assistant Professor. There I will continue to study how mental health systems and their workforce can better support recovery and equitable access to care. I will also teach and mentor students in computational and mixed methods for mental health services research.
 
 <div class="areas-footer">
   <span class="areas-label">Research areas</span>
