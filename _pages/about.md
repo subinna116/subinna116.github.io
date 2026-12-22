@@ -24,11 +24,11 @@ not an add-on to it, and I put lived experience and peer leadership at
 the center of how care gets designed. I have also turned to computational 
 methods that let me ask different questions of large-scale data.
 
-Methodologically, I use quantitative, computational, and mixed-methods approaches, including machine learning, natural language processing, structural equation modeling, and multilevel modeling. I use these tools to generate evidence that informs mental health policy, service delivery, and implementation.
+Methodologically, I use quantitative, computational, and mixed-methods approaches, including machine learning, natural language processing, structural equation modeling, and multilevel modeling. I use these tools to generate evidence that informs mental health policy, service delivery, and implementation. Even at this scale, I keep the analysis anchored in the perspectives of the people and communities behind the data.
 
-My dissertation examines how the peer specialist role is defined and valued in the labor market. In *Rhetoric of Peer Support and Reality of Labor*, I analyze peer specialist job postings to study how employers construct the role, the institutional contexts that shape it, and how the work is compensated.
+My dissertation examines how the peer specialist role is defined and valued in the labor market. In *Rhetoric of Peer Support and Reality of Labor*, I analyze peer specialist job postings to study how employers construct the role, the institutional contexts that shape it, and how the work is compensated. Reading the role through the language of these postings, I ask whether peer work keeps its distinctive, lived-experience grounding or drifts toward clinical and administrative tasks as it is absorbed into mainstream services.
 
-In August 2027, I will join the School of Social Work at Arizona State University as a tenure-track Assistant Professor. There I will continue to study how mental health systems and their workforce can better support recovery and equitable access to care. I will also teach and mentor students in computational and mixed methods for mental health services research.
+In August 2027, I will join the School of Social Work at Arizona State University as a tenure-track Assistant Professor.
 
 <div class="areas-footer">
   <span class="areas-label">Research areas</span>
